@@ -49,6 +49,7 @@
     "@firebase/app": "^0.16.1",
     "commander": "^15.0.0",
     "firebase-admin": "^14.3.0",
+    "tar": "^8.1.0"
     "tar": "^8.1.10"
   },
   "overrides": {
